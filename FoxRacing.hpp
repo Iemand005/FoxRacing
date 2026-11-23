@@ -186,7 +186,7 @@ public:
 
 	void ProcessInput() {
 		SDL_Event event;
-		auto window = GetWindow<fe::SDLWindow>();
+		auto window = getWindow<fe::SDLWindow>();
 		window->UpdateJoysticks();
 		while (window->PollSDLEvent(&event)) {
 			ImGui_ImplSDL3_ProcessEvent(&event);
@@ -270,7 +270,7 @@ public:
 	}
 
 	void Run() {
-		auto window = this->GetWindow<fe::SDLWindow>();
+		auto window = this->getWindow<fe::SDLWindow>();
 		window->Show();
 		window->DisableVSync();
 
@@ -284,7 +284,7 @@ public:
 
 		SyncCameraToCar();
 
-		while (!window->ShouldClose()) {
+		while (!window->shouldClose()) {
 			ProcessInput();
 
 			GetPhysicsFactory()->SetGravity(glm::vec3(0.0f, -9.81f, 0.0f));
