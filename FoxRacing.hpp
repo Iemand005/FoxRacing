@@ -55,7 +55,7 @@ public:
 		if (!options.useVulkan)
 			LoadShaders("resources/shaders/VertexShader.glsl", "resources/shaders/FragmentShader.glsl");
 
-		RefreshJoysticks();
+		refreshJoysticks();
 		LoadModels();
 
 		GetPhysicsFactory()->EnableGravity();
