@@ -25,7 +25,7 @@
 #include <physics/PhysicsVehicle.hpp>
 #include <Graphics/VulkanDevice.hpp>
 #ifdef FE_INCLUDE_OPENVR
-#include <vr/OpenVR.hpp>
+#include <xr/OpenVR.hpp>
 #endif
 
 class FoxRacing : public fe::EditableGame {
