@@ -20,12 +20,12 @@ fenix_configure_game_target(FoxRacing
 )
 
 fenix_copy_resources(FoxRacing TARGET_NAME CopyResources_FoxRacing DESTINATION "${CMAKE_CURRENT_BINARY_DIR}/resources")
-fenix_compile_shaders(FoxRacing
-  SOURCE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/resources/shaders"
-  OUTPUT_DIR "${CMAKE_CURRENT_BINARY_DIR}/resources/shaders"
-  TARGET_NAME SPIRV_Shaders_FoxRacing
-  DEFINES -DFE_VULKAN
-)
+# fenix_compile_shaders(FoxRacing
+#   SOURCE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/resources/shaders"
+#   OUTPUT_DIR "${CMAKE_CURRENT_BINARY_DIR}/resources/shaders"
+#   TARGET_NAME SPIRV_Shaders_FoxRacing
+#   DEFINES -DFE_VULKAN
+# )
 if(TARGET SPIRV_Shaders_FoxRacing AND TARGET CopyResources_FoxRacing)
   add_dependencies(SPIRV_Shaders_FoxRacing CopyResources_FoxRacing)
 endif()
